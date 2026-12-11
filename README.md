@@ -1,5 +1,7 @@
 # Sound Lower
 
+<img width="813" height="763" alt="image" src="https://github.com/user-attachments/assets/cb3e6524-26f8-47e6-bec7-c0358d0dc468" />
+
 A local audio editor for recreating the sound of old mobile phones. Requires Node.js 20 or newer.
 
 ```powershell
@@ -15,3 +17,4 @@ Use **Original** to compare without effects. Player volume only affects monitori
 **Speed / Nightcore** changes playback speed and pitch together. Try 125%. Adjust **Bass boost** and **Bass filter frequency** to control the low end. These effects also apply to exports. The waveform and time display use the original track position.
 
 WAV export is built in. MP3, Opus, and AMR-NB require FFmpeg with the corresponding encoders in PATH. Set `FFMPEG_PATH` to point to a specific executable, or `PORT` to choose a server port. The server listens on `127.0.0.1`. There are no npm dependencies.
+
